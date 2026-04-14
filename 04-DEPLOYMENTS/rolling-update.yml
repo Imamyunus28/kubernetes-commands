@@ -12,11 +12,11 @@ spec:
       labels:
         app: dashboard-deploy
       annotations:
-        kubernetes.io/change-cause: "version 1 changed website color to red"
+        kubernetes.io/change-cause: " version 3 This is my yellow wbesite"
     spec:
       containers:
       - name: dashboard-deploy
-        image: tsola2002/omatsola-repo:v3
+        image: imaam28/codefortress-repo:yellow
         resources:
           limits:
             memory: "128Mi"

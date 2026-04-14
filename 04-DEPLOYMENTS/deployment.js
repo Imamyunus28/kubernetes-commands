@@ -1,4 +1,4 @@
-// this will display all kubernetes objects in your cluster
+    // this will display all kubernetes objects in your cluster
 kubectl api-resources
 
 // this will run a pod using declarative command

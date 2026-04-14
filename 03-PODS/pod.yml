@@ -3,14 +3,25 @@ kind: Pod
 metadata:
   name: personal
   labels:
-    name: personal
+    app: personal
 spec:
   containers:
-  - name: personal
-    image: tsola2002/omatsola-repo:latest
-    resources:
-      limits:
-        memory: "128Mi"
-        cpu: "500m"    
-    ports:
-      - containerPort: 80
+    - name: personal
+      image: imaam28/codefortress-repo:tagname
+      imagePullPolicy: Always
+      resources:
+        limits:
+          memory: "128Mi"
+          cpu: "500m"
+      ports:
+        - containerPort: 80
+
+    - name: personal2
+      image: imaam28/codefortress-repo:tagname
+      imagePullPolicy: Always
+      resources:
+        limits:
+          memory: "128Mi"
+          cpu: "500m"
+      ports:
+        - containerPort: 80

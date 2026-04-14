@@ -1,0 +1,23 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: imam-app
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: imam-app
+  template:
+    metadata:
+      labels:
+        app: imam-app
+    spec:
+      containers:
+      - name: imam-app
+        image: imaam28/my-website:latest
+        resources:
+          limits:
+            memory: "128Mi"
+            cpu: "500m"
+        ports:
+        - containerPort: 80
